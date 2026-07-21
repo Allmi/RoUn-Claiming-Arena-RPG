@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Interactive district guide for Arena, the Ring City.">
-  <title>Arena: The Ring City — City Guide</title>
+  <meta name="description" content="Interactive district and venue guide for Arena.">
+  <title>Arena — City Guide</title>
   <style>
     :root {
       color-scheme: dark;
@@ -366,7 +366,7 @@
     <header class="masthead">
       <div class="title-block">
         <h1>Arena</h1>
-        <p>The Ring City</p>
+        <p>City Guide</p>
       </div>
       <p class="instruction">Hover over a district to glimpse its character. Click or tap to keep a district selected.</p>
     </header>
@@ -417,31 +417,31 @@
 
       <aside class="info-panel" id="district-panel" aria-live="polite">
         <div class="panel-inner" id="panel-inner">
-          <p class="eyebrow" id="district-direction">Arena · The Ring City</p>
+          <p class="eyebrow" id="district-direction">Arena · City Overview</p>
           <h2 id="district-title">Welcome to Arena</h2>
           <p id="district-tagline">A city built around combat, wagers, reputation, and the people who profit from all three.</p>
-          <p id="district-summary">The Grand Arena anchors the city, but it does not contain it. Six districts radiate from the center, each with its own economy, local ring, crowd, risks, and reasons to visit. Move inward for records, prestige, and official power. Move outward for anonymity, cheaper opportunity, private rules, and greater uncertainty.</p>
+          <p id="district-summary">The Grand Arena anchors the city, but it does not contain it. Six districts radiate from the center, each with its own economy, licensed venue, crowd, risks, and reasons to visit. The Arena Circuit Road joins the six spokes around the central precinct. Inner areas emphasize records, visibility, and regulation; market areas hold most licensed commerce and ordinary services; outer areas offer cheaper access, privacy, local specialization, and greater uncertainty.</p>
           <dl class="facts" id="district-facts"></dl>
-          <div class="legend" id="ring-legend" aria-label="The three social rings">
-            <span>Crown Circle<br>Power &amp; Records</span>
-            <span>Brass Ring<br>Licensed City Life</span>
-            <span>Ash Ring<br>Freedom &amp; Risk</span>
+          <div class="legend" id="layer-legend" aria-label="The three district layer modifiers">
+            <span>Inner<br>Records &amp; Visibility</span>
+            <span>Market<br>Commerce &amp; Services</span>
+            <span>Outer<br>Privacy &amp; Local Risk</span>
           </div>
         </div>
       </aside>
     </section>
 
-    <p class="footer-note">Arena is explored through established districts and anchor venues. Smaller streets, shops, rings, and secrets emerge through play.</p>
+    <p class="footer-note">Arena is explored through established districts and anchor venues. Smaller streets, shops, venues, and secrets emerge through play.</p>
   </main>
 
   <script>
     const districtData = {
       overview: {
         color: "#d7b873",
-        direction: "Arena · The Ring City",
+        direction: "Arena · City Overview",
         title: "Welcome to Arena",
         tagline: "A city built around combat, wagers, reputation, and the people who profit from all three.",
-        summary: "The Grand Arena anchors the city, but it does not contain it. Six districts radiate from the center, each with its own economy, local ring, crowd, risks, and reasons to visit. Move inward for records, prestige, and official power. Move outward for anonymity, cheaper opportunity, private rules, and greater uncertainty.",
+        summary: "The Grand Arena anchors the city, but it does not contain it. Six districts radiate from the center, each with its own economy, licensed venue, crowd, risks, and reasons to visit. The Arena Circuit Road joins the six spokes around the central precinct. Inner areas emphasize records, visibility, and regulation; market areas hold most licensed commerce and ordinary services; outer areas offer cheaper access, privacy, local specialization, and greater uncertainty.",
         facts: [],
         showLegend: true
       },
@@ -466,7 +466,7 @@
         summary: "Pale stone, broad stairs, formal gardens, elite lodging, and private balconies define the northern district. Near the center, famous fighters meet agents and patrons under perfect lighting. Toward the wall, old villas hide private training, discreet scandals, debt arrangements, and quieter forms of influence.",
         facts: [
           ["Main Street", "Laurel Rise"],
-          ["Local Ring", "The Gilded Step — an elevated licensed court built for spectacle and prestigious audiences."],
+          ["Licensed Venue", "The Gilded Step — an elevated licensed court built for spectacle and prestigious audiences."],
           ["Key Places", "The Golden Gallery · White Stag Rooms"],
           ["Known For", "Sponsors, agents, luxury lodging, noble spectators, curated reputations, and expensive discretion."],
           ["Betting Mood", "Names, beauty, lineage, controlled technique, and a convincing public narrative."],
@@ -481,7 +481,7 @@
         summary: "Forgeward is dense with furnaces, armorers, weapon smiths, inspectors, repair yards, chains, cranes, and heavy labor. The inner streets serve elite commissions and formal inspection. Farther out, smoke thickens around scrap markets, stolen components, practical workshops, and gear whose history is better left unasked.",
         facts: [
           ["Main Street", "Hammer Row"],
-          ["Local Ring", "Cinder Court — a heat-scorched licensed court built for weapons, armor, heavy bodies, and hard impacts."],
+          ["Licensed Venue", "Cinder Court — a heat-scorched licensed court built for weapons, armor, heavy bodies, and hard impacts."],
           ["Key Places", "The Ninth Hammer · Red Stitch Clinic"],
           ["Known For", "Weapons, armor, repairs, inspections, labor disputes, prototype equipment, and sabotage rumors."],
           ["Betting Mood", "Strength, durability, armor, practical experience, and fighters trusted by working crews."],
@@ -496,7 +496,7 @@
         summary: "Canals, steam, bridges, bathhouse domes, tiled roofs, clinics, laundries, and body-compatible services fill the southeastern quarter. Famous clients recover near the center behind private doors. Toward the outer wall, public washhouses, canal yards, cheaper healers, and less regulated body work keep the district awake through the night.",
         facts: [
           ["Main Street", "Steamglass Walk"],
-          ["Local Ring", "The Drowned Bell — a sunken licensed court with shallow water, steam, wet tile, and changing footing."],
+          ["Licensed Venue", "The Drowned Bell — a sunken licensed court with shallow water, steam, wet tile, and changing footing."],
           ["Key Places", "Second Skin Baths · House of the Red Thread"],
           ["Known For", "Healing, baths, aftercare, body workers, unusual anatomies, aquatic access, and quiet intimacy."],
           ["Betting Mood", "Stamina, flexibility, recovery, grappling, hidden injuries, and compatibility with difficult terrain."],
@@ -511,7 +511,7 @@
         summary: "Food halls, taverns, theaters, pleasure businesses, public betting, performers, gossip, and dense market streets crowd the southern avenue. The respectable entertainment houses stand nearer the center. Farther out, the night market loosens into cheap rooms, informal circles, street performances, and deals made because nobody wants to go home yet.",
         facts: [
           ["Main Street", "Copper Lantern Way"],
-          ["Local Ring", "The Bellmouth — a licensed market ring surrounded by stalls, balconies, bells, bookmakers, and very close spectators."],
+          ["Licensed Venue", "The Bellmouth — a licensed market venue surrounded by stalls, balconies, bells, bookmakers, and very close spectators."],
           ["Key Places", "The Seven Tables · The Loose Purse"],
           ["Known For", "Food, taverns, theater, public betting, sex work, spectacle, gossip, and crowded nights."],
           ["Betting Mood", "Beauty, novelty, charisma, crowd work, memorable entrances, and dramatic reversals."],
@@ -526,7 +526,7 @@
         summary: "The largest city gate opens into broad dusty roads, caravans, wagons, warehouses, stables, labor exchanges, cheap lodging, animal yards, and temporary camps. Valuable cargo and wealthy arrivals move through the inner routes. Beyond them, foreign crews, smugglers, exhausted workers, and unknown fighters make the district difficult to read and easy to underestimate.",
         facts: [
           ["Main Street", "Axle Road"],
-          ["Local Ring", "The Wheel Yard — a packed-earth licensed ring suited to endurance, obstacles, improvised combat, and unfamiliar bodies."],
+          ["Licensed Venue", "The Wheel Yard — a packed-earth licensed venue suited to endurance, obstacles, improvised combat, and unfamiliar bodies."],
           ["Key Places", "The Bent Axle · The Black Chain"],
           ["Known For", "Caravans, freight, stables, labor, foreign fighters, cheap beds, smuggling, and temporary communities."],
           ["Betting Mood", "Outsiders are often mispriced; locals favor endurance, toughness, improvisation, and known crews."],
@@ -541,7 +541,7 @@
         summary: "Black glass, slate towers, blue-violet light, record halls, enchanters, contract specialists, libraries, and alchemical yards define the northwest. Official scribes and registered magic cluster inward. Near the wall, curse brokers, counterfeit seals, illegal wards, and information stripped of context circulate through stranger architecture.",
         facts: [
           ["Main Street", "Mirror-Ink Lane"],
-          ["Local Ring", "The Hexwell — a sunken black-glass licensed arena with configurable wards for spell, spirit, construct, and transformation bouts."],
+          ["Licensed Venue", "The Hexwell — a sunken black-glass licensed arena with configurable wards for spell, spirit, construct, and transformation bouts."],
           ["Key Places", "Veyra’s Faultless Enchantments · The Crooked Quill"],
           ["Known For", "Magic, records, contracts, cursed goods, information, loopholes, specialist bookmakers, and experimental work."],
           ["Betting Mood", "Visible power is overvalued; preparation, control limits, compatibility, and rule knowledge are often underpriced."],
@@ -559,7 +559,7 @@
     const tagline = document.getElementById("district-tagline");
     const summary = document.getElementById("district-summary");
     const facts = document.getElementById("district-facts");
-    const legend = document.getElementById("ring-legend");
+    const legend = document.getElementById("layer-legend");
 
     let pinnedDistrict = "overview";
     let displayedDistrict = "overview";
